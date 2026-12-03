@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:01:18.645Z",
+  "generated_at": "2026-12-03T05:54:42.269Z",
   "meta": {
     "name": "全民監督",
     "name_en": "CivicLens Taiwan",
@@ -1760,6 +1760,47 @@
         {
           "label": "立法院公報 第 115 卷第 54 期（PDF，第 179 頁，554 頁全文）",
           "url": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/115/54/LCIDC01_1155401.pdf",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "env-009",
+      "vertical": "environment_governance",
+      "title": "台南七股黑面琵鷺棲地旁 6 公頃魚塭遭填不明土方（環團會勘）",
+      "agency": "臺南市政府（農業局、環境保護局、地政局）；環境部；檢警環聯合稽查",
+      "site": "臺南市七股區三股里南 31 鄉道旁（黑面琵鷺保護區旁農牧用地）",
+      "finding": "逾 6 公頃魚塭用地近 2 個月遭大規模傾倒回填，堆高約 8 公尺、估計數十萬噸土方與不明黑土；環團質疑夾雜事業廢棄物，要求停工、公開開挖檢測並追查車流；市府要求運走並擴大採樣",
+      "report_date": "2026-12-02",
+      "source_url": "https://www.cna.com.tw/news/aloc/202612020121.aspx",
+      "source_note": "中央社 2026-12-02（記者楊思瑞）：環團控台南七股魚塭地填廢棄物、市府將擴大採樣檢測；另見東森新聞、中時新聞同日報導",
+      "note": "【事實】台南市七股區三股里南 31 鄉道旁一塊逾 6 公頃的農牧用地（原魚塭），近 2 個月遭大規模傾倒回填，堆置高度約 8 公尺，估計數十萬噸土方與不明黑土。該地緊鄰黑面琵鷺重要棲地（七股潟湖南岸）。【環團說法（2026-12-02 會勘）】質疑土方夾雜營建剩餘土方與事業廢棄物，要求：立即勒令停工、沒入機具、公開開挖採樣並做毒性檢測、調閱路口監視器追查砂石車流向、啟動檢警環聯合偵辦。【市府回應】農業局要求業者將高於原地面之土方運走，並將擴大挖掘採樣檢測（媒體報導約 250 處）；其餘稽查與裁罰進度待官方公告。【媒體報導】東森新聞指該地地主為建商（未經官方確認，僅供追查線索）。★ 本案為環團指控與市府初步處置，是否含事業廢棄物、是否違法，須以主管機關採樣檢測與司法認定為準；本站不預判。★ 缺口：土方來源與聯單、地主與承租關係、採樣檢測結果、裁罰與移送紀錄皆未公開。",
+      "data_status": {
+        "media_report": "PARTIAL",
+        "soil_source": "NOT_PUBLISHED",
+        "test_results": "NOT_PUBLISHED",
+        "enforcement": "NOT_PUBLISHED",
+        "land_owner": "NOT_PUBLISHED"
+      },
+      "gov_level": "local_gov",
+      "county": "臺南市",
+      "event_status": "UNDER_REVIEW",
+      "discovery_date": "2026-12-03",
+      "follow_up_date": "2027-01-03",
+      "media_links": [
+        {
+          "label": "中央社：環團控台南七股魚塭地填廢棄物 市府將擴大採樣檢測（2026-12-02）",
+          "url": "https://www.cna.com.tw/news/aloc/202612020121.aspx",
+          "type": "news"
+        },
+        {
+          "label": "東森新聞：漁塭地主是建商 環團控疑回填營造廢棄物",
+          "url": "https://news.ebc.net.tw/news/living/583586",
+          "type": "news"
+        },
+        {
+          "label": "中時：台南黑琵棲地旁堆土高達 8 公尺 市府將挖 250 處檢測（2026-12-02）",
+          "url": "https://www.chinatimes.com/realtimenews/20261202003610-260405",
           "type": "news"
         }
       ]
