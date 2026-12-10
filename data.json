@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:31:06.242Z",
+  "generated_at": "2026-12-10T01:02:42.525Z",
   "meta": {
     "name": "全民監督",
     "name_en": "CivicLens Taiwan",
@@ -1801,6 +1801,36 @@
         {
           "label": "中時：台南黑琵棲地旁堆土高達 8 公尺 市府將挖 250 處檢測（2026-12-02）",
           "url": "https://www.chinatimes.com/realtimenews/20261202003610-260405",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "pcc-chcg-offshore-2026-12",
+      "vertical": "procurement",
+      "title": "彰化彰濱離岸風電運維基地完工後遲未開放使用（監察院糾正縣府）",
+      "agency": "彰化縣政府；審計部彰化縣審計室；監察院",
+      "site": "彰化縣彰濱工業區（離岸風電運維基地）",
+      "finding": "基地完工後遲未開放使用，審計機關促請改善；監察院參採審計室意見立案調查，於 115 年 4 月 14 日公告糾正彰化縣政府",
+      "report_date": "2026-10-16",
+      "source_url": "https://www.audit.gov.tw/p/16-1000-11955.php?Lang=zh-tw",
+      "source_note": "審計部彰化縣審計室（發布 2026-10-16）：「彰化縣政府彰濱離岸風電運維基地完工後遲未開放使用，審計機關促請改善，並經監察院糾正」；★ 本站抓取該頁時遭站方防護阻擋（回傳非內容頁），僅能以頁面標題與搜尋摘要記錄",
+      "note": "依審計部彰化縣審計室公告（2026-10-16）：彰化縣政府辦理「彰濱離岸風電運維基地」，完工後遲未開放使用；審計機關促請改善，監察院參採審計室所提意見及資料，針對「運維基地完工仍未啟用」等缺失立案調查，並於 **115 年 4 月 14 日公告糾正縣政府**。★ 本站未能取得該頁全文（站方防護阻擋），因此：① 本筆僅記錄官方標題層級事實（完工未啟用、監察院糾正）；② 基地造價、契約金額、啟用時程與改善進度**尚未取得**，一律標「未公開」；③ 待取得完整頁面或監察院糾正案文後補齊。★ 本筆為審計與監察機關意見之記錄，非違法認定。",
+      "data_status": {
+        "audit_notice": "PARTIAL",
+        "correction_text": "NOT_PUBLISHED",
+        "cost": "NOT_PUBLISHED",
+        "activation_progress": "NOT_PUBLISHED"
+      },
+      "gov_level": "local_gov",
+      "county": "彰化縣",
+      "event_status": "UNDER_REVIEW",
+      "discovery_date": "2026-12-10",
+      "follow_up_date": "2027-01-10",
+      "media_links": [
+        {
+          "label": "審計部彰化縣審計室：彰濱離岸風電運維基地完工後遲未開放使用（2026-10-16）",
+          "url": "https://www.audit.gov.tw/p/16-1000-11955.php?Lang=zh-tw",
           "type": "news"
         }
       ]
