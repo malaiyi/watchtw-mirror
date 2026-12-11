@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:02:42.523Z",
+  "generated_at": "2026-12-11T01:02:25.881Z",
   "note": "「已收錄」＝有至少 1 個條目的機關；空白不代表沒問題，只代表本站尚未查證。",
   "central": [
     {
@@ -74,7 +74,7 @@
     },
     {
       "name": "審計部",
-      "n": 3
+      "n": 4
     },
     {
       "name": "立法院",
@@ -144,7 +144,7 @@
     },
     {
       "name": "屏東縣",
-      "n": 0
+      "n": 1
     },
     {
       "name": "宜蘭縣",
@@ -264,7 +264,7 @@
   "summary": {
     "central_pct": 56,
     "supervisory_pct": 100,
-    "county_gov_pct": 45,
+    "county_gov_pct": 50,
     "county_council_pct": 0
   }
 }
