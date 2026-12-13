@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:01:48.639Z",
+  "generated_at": "2026-12-13T01:02:04.950Z",
   "meta": {
     "name": "全民監督",
     "name_en": "CivicLens Taiwan",
@@ -1896,6 +1896,36 @@
         {
           "label": "自由時報：苗縣 4 月暴雨災損 4.2 億 下水道破損 6 年修不好（2026-09-09）",
           "url": "https://news.ltn.com.tw/news/life/paper/1769993",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "env-010",
+      "vertical": "environment_governance",
+      "title": "丹娜絲颱風重創嘉義新塭滯洪池水面光電 全臺 12 萬片受損（監察院調查）",
+      "agency": "經濟部（能源署、水利署）；嘉義縣政府；環境部；各滯洪池管理機關與光電業者",
+      "site": "嘉義縣布袋鎮、新塭等滯洪池（水面型光電）；全臺受災案場",
+      "finding": "丹娜絲颱風 114-07-06 登陸嘉義布袋，造成 2 死 708 傷、逾百萬戶停電、2,454 支電桿倒斷；嘉義新塭等滯洪池水面型光電板受創嚴重，全臺多達 12 萬片光電板遭重創；監察院調查耐風標準、水質檢測與清理",
+      "report_date": "2026-07-27",
+      "source_url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=135&s=49722",
+      "source_note": "監察院調查報告 115 財調 0026（葉宜津委員調查；審議 115-07-23、公告 115-07-27）",
+      "note": "【災情】丹娜絲颱風於 114 年 7 月 6 日深夜自嘉義縣布袋鎮登陸，為 120 年來首個登陸嘉義的颱風，造成 **2 死 708 傷**、**逾百萬戶停電**、全臺電桿倒斷 **2,454 支**。【光電災損】嘉義縣新塭等數座滯洪池上的水面型光電板受創嚴重，累計全臺多達 **12 萬片**光電板遭重創。【調查重點】水面型光電板的**災害韌性**為何？主管機關有無建置**耐風標準**、**水質檢測機制**？後續清理是否造成環境污染？【狀態】監察院載明「機關檢討改善情形，仍須持續定期追蹤」。★ 本筆為監察院調查報告之記錄，非違法認定；★ 缺口：耐風設計標準、水質檢測原始數據、廢板清理流向與數量皆未公開。",
+      "data_status": {
+        "investigation_report": "PUBLISHED",
+        "resilience_standard": "NOT_PUBLISHED",
+        "water_test": "NOT_PUBLISHED",
+        "cleanup_trace": "NOT_PUBLISHED"
+      },
+      "gov_level": "local_gov",
+      "county": "嘉義縣",
+      "event_status": "UNDER_REVIEW",
+      "discovery_date": "2026-12-13",
+      "follow_up_date": "2027-01-13",
+      "media_links": [
+        {
+          "label": "監察院：水面型光電板災害韌性案（115財調0026，2026-07-27 公告）",
+          "url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=135&s=49722",
           "type": "news"
         }
       ]
