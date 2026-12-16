@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:30:41.866Z",
+  "generated_at": "2026-12-16T01:01:47.502Z",
   "meta": {
     "name": "全民監督",
     "name_en": "CivicLens Taiwan",
@@ -1926,6 +1926,36 @@
         {
           "label": "監察院：水面型光電板災害韌性案（115財調0026，2026-07-27 公告）",
           "url": "https://www.cy.gov.tw/CyBsBoxContent.aspx?n=135&s=49722",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "pcc-il-procurement-2026-12",
+      "vertical": "procurement",
+      "title": "宜蘭縣政府及所屬採購作業核有共同性缺失（審計部宜蘭縣審計室）",
+      "agency": "宜蘭縣政府及所屬機關；審計部宜蘭縣審計室",
+      "site": "宜蘭縣",
+      "finding": "採購作業核有共同性缺失（如未依規定訂定投標廠商資格等）；審計機關促請改善，縣府已通函檢討並列入採購稽核",
+      "report_date": "2026-10-16",
+      "source_url": "https://www.audit.gov.tw/p/16-1000-11957.php",
+      "source_note": "審計部宜蘭縣審計室（發布 2026-10-16）：「宜蘭縣政府及所屬辦理採購作業核有共同性缺失，審計機關促請改善，已通函檢討並列入採購稽核」；★ 該頁面自動抓取遭站方防護阻擋（回 82 字非內容頁），本筆僅以官方標題與搜尋摘要記錄",
+      "note": "依審計部宜蘭縣審計室公告（2026-10-16）：宜蘭縣政府及所屬辦理採購作業核有**共同性缺失**，審計機關促請改善；縣府**已通函檢討並列入採購稽核**，以提升政府採購效能與品質。搜尋摘要另提及缺失樣態包含「未依規定訂定投標廠商資格」。★ 限制：本站未能取得頁面全文（審計部防護阻擋），因此僅記錄官方標題層級事實；缺失件數、涉及金額、稽核結果與裁處情形**皆未取得**，一律標「未公開」，待取得完整頁面或審核報告後補齊。★ 本筆為審計機關意見之記錄，非違法認定。",
+      "data_status": {
+        "audit_notice": "PARTIAL",
+        "deficiency_detail": "NOT_PUBLISHED",
+        "procurement_amount": "NOT_PUBLISHED",
+        "audit_followup": "NOT_PUBLISHED"
+      },
+      "gov_level": "local_gov",
+      "county": "宜蘭縣",
+      "event_status": "UNDER_REVIEW",
+      "discovery_date": "2026-12-16",
+      "follow_up_date": "2027-01-16",
+      "media_links": [
+        {
+          "label": "審計部宜蘭縣審計室：縣府及所屬採購作業共同性缺失（2026-10-16）",
+          "url": "https://www.audit.gov.tw/p/16-1000-11957.php",
           "type": "news"
         }
       ]
