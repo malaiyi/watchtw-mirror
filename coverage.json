@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:01:47.501Z",
+  "generated_at": "2026-12-18T01:02:09.021Z",
   "note": "「已收錄」＝有至少 1 個條目的機關；空白不代表沒問題，只代表本站尚未查證。",
   "central": [
     {
@@ -70,7 +70,7 @@
   "supervisory": [
     {
       "name": "監察院",
-      "n": 2
+      "n": 3
     },
     {
       "name": "審計部",
@@ -132,7 +132,7 @@
     },
     {
       "name": "南投縣",
-      "n": 0
+      "n": 1
     },
     {
       "name": "雲林縣",
@@ -264,7 +264,7 @@
   "summary": {
     "central_pct": 56,
     "supervisory_pct": 100,
-    "county_gov_pct": 59,
+    "county_gov_pct": 64,
     "county_council_pct": 0
   }
 }

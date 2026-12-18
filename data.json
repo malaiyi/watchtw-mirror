@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:01:47.502Z",
+  "generated_at": "2026-12-18T01:02:09.023Z",
   "meta": {
     "name": "全民監督",
     "name_en": "CivicLens Taiwan",
@@ -1956,6 +1956,41 @@
         {
           "label": "審計部宜蘭縣審計室：縣府及所屬採購作業共同性缺失（2026-10-16）",
           "url": "https://www.audit.gov.tw/p/16-1000-11957.php",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "env-011",
+      "vertical": "environment_governance",
+      "title": "清境旅宿安全檢查 9 成有缺失卻未公開（監察院糾正南投縣政府）",
+      "agency": "南投縣政府；監察院（田秋堇、蔡崇義委員調查）",
+      "site": "南投縣仁愛鄉清境地區（民宿多位於山崩與地滑地質敏感區、大規模崩塌潛勢區）",
+      "finding": "清境地區旅宿建築物安全檢查分級成果未主動公開；監察院多次函請縣府公開遭拒，致消費者對安全資訊毫不知情；監察院於 2026-05 公告糾正南投縣政府",
+      "report_date": "2026-05-24",
+      "source_url": "https://www.cna.com.tw/news/aipl/202605240037.aspx",
+      "source_note": "中央社 2026-05-24「清境旅宿 9 成有缺失卻未公開 監察院糾正南投縣政府」；另見聯合報同案報導",
+      "note": "【調查】監委田秋堇、蔡崇義立案調查：依該安全檢查作業，清境地區民宿多數位於「山崩與地滑地質敏感區」及「大規模崩塌災害潛勢地區」，在強降雨或地震威脅下存在安全風險。【爭點】監察院多次函請南投縣政府主動公開安全檢查作業**分級成果**，縣府多次回函拒絕，導致消費者對攸關其安全的資訊毫不知情。【結果】監察院公告**糾正南投縣政府**（媒體標題稱「9 成有缺失卻未公開」）。★ 本筆為監察院調查與媒體報導之記錄，非違法認定；安全檢查完整結果、缺失清單與改善進度由縣府掌握，本站標記為「未公開」——這正是本案的核心問題。★ 缺口：安全檢查分級成果、缺失清單、改善進度、民宿清冊皆未公開。",
+      "data_status": {
+        "media_report": "PARTIAL",
+        "inspection_results": "NOT_PUBLISHED",
+        "deficiency_list": "NOT_PUBLISHED",
+        "improvement": "NOT_PUBLISHED"
+      },
+      "gov_level": "local_gov",
+      "county": "南投縣",
+      "event_status": "UNDER_REVIEW",
+      "discovery_date": "2026-12-18",
+      "follow_up_date": "2027-01-18",
+      "media_links": [
+        {
+          "label": "中央社：清境旅宿 9 成有缺失卻未公開 監察院糾正南投縣政府（2026-05-24）",
+          "url": "https://www.cna.com.tw/news/aipl/202605240037.aspx",
+          "type": "news"
+        },
+        {
+          "label": "聯合報：清境農場旅宿建築物安全檢查未主動公開 監察院糾正南投縣政府",
+          "url": "https://udn.com/news/story/7325/9522013",
           "type": "news"
         }
       ]
