@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:02:09.023Z",
+  "generated_at": "2026-12-19T01:01:53.327Z",
   "meta": {
     "name": "全民監督",
     "name_en": "CivicLens Taiwan",
@@ -1991,6 +1991,36 @@
         {
           "label": "聯合報：清境農場旅宿建築物安全檢查未主動公開 監察院糾正南投縣政府",
           "url": "https://udn.com/news/story/7325/9522013",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "pcc-hl-pack-2026-12",
+      "vertical": "procurement",
+      "title": "花蓮採購 11 萬組緊急避難包 仍有 2 萬多組未發放（審計室要求改善）",
+      "agency": "花蓮縣政府；審計部花蓮縣審計室",
+      "site": "花蓮縣",
+      "finding": "縣府追加預算採購 11 萬組緊急避難包，截至 2026 年 3 月仍有 2 萬多組未發放；發放方式不一致，也缺乏事後稽核機制；審計室要求縣府改善",
+      "report_date": "2026-08-04",
+      "source_url": "https://www.cna.com.tw/news/aloc/202608040235.aspx",
+      "source_note": "中央社 2026-08-04（記者張祈花蓮報導）：花蓮採購避難包未發完，審計室要求縣府改善",
+      "note": "【審計發現（媒體引述）】花蓮縣府追加預算採購 **11 萬組**緊急避難包，審計室審核發現，截至 2026 年 3 月還有 **2 萬多組未發放**；發放方式不一致，也缺乏事後稽核機制；審計室要求縣府改善。★ 以上為媒體引述審計室意見；採購金額、發放清冊、稽核結果與改善進度**皆未公開**，本站不補推測值。★ 本筆為審計意見之記錄，非違法認定。",
+      "data_status": {
+        "audit_findings": "PARTIAL",
+        "procurement_amount": "NOT_PUBLISHED",
+        "distribution_list": "NOT_PUBLISHED",
+        "improvement": "NOT_PUBLISHED"
+      },
+      "gov_level": "local_gov",
+      "county": "花蓮縣",
+      "event_status": "UNDER_REVIEW",
+      "discovery_date": "2026-12-19",
+      "follow_up_date": "2027-01-19",
+      "media_links": [
+        {
+          "label": "中央社：花蓮採購避難包未發完 審計室要求縣府改善（2026-08-04）",
+          "url": "https://www.cna.com.tw/news/aloc/202608040235.aspx",
           "type": "news"
         }
       ]
