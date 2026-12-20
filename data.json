@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:01:53.327Z",
+  "generated_at": "2026-12-20T01:01:58.157Z",
   "meta": {
     "name": "全民監督",
     "name_en": "CivicLens Taiwan",
@@ -2021,6 +2021,41 @@
         {
           "label": "中央社：花蓮採購避難包未發完 審計室要求縣府改善（2026-08-04）",
           "url": "https://www.cna.com.tw/news/aloc/202608040235.aspx",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "pcc-hcc-land-2026-12",
+      "vertical": "procurement",
+      "title": "竹北土地重劃圖籍錯誤致「一堵牆越界」爭議十數年（監察院糾正新竹縣政府）",
+      "agency": "新竹縣政府（地政處）；內政部（函請督導）",
+      "site": "新竹縣竹北市（土地重劃區）",
+      "finding": "竹北土地重劃相關圖籍錯誤，致圖、地、簿不符；地政機關長年「盲目配賦、敷衍更正」，將錯誤風險轉嫁民眾；一堵牆越界爭議引發十數年民怨；監察院 2026-06-24 公告糾正縣府",
+      "report_date": "2026-06-24",
+      "source_url": "https://www.cna.com.tw/news/aipl/202606240219.aspx",
+      "source_note": "中央社 2026-06-24（記者高華謙）：監院指土地重劃圖籍錯誤引多年民怨、糾正新竹縣政府；官方新聞稿 cy.gov.tw/News_Content.aspx?n=792&s=37604（本站抓取遭 403 阻擋）",
+      "note": "【監察院說法（2026-06-24）】新竹縣竹北土地重劃相關圖籍錯誤，地政機關長年「**盲目配賦、敷衍更正**」，一再將錯誤風險轉嫁民眾，導致一堵牆越界爭議引發十數年民怨糾紛，因此**糾正新竹縣政府**，並函請內政部積極督導地方落實圖籍清查；要求縣府積極協處以息民怨。【缺口】圖籍錯誤件數與清冊、更正紀錄、受影響地號與住戶、賠償或補救方案**皆未公開**。★ 本筆為監察院調查與媒體報導之記錄，非違法認定。",
+      "data_status": {
+        "media_report": "PARTIAL",
+        "registry_error_list": "NOT_PUBLISHED",
+        "correction_log": "NOT_PUBLISHED",
+        "remedy_plan": "NOT_PUBLISHED"
+      },
+      "gov_level": "local_gov",
+      "county": "新竹縣",
+      "event_status": "UNDER_REVIEW",
+      "discovery_date": "2026-12-20",
+      "follow_up_date": "2027-01-20",
+      "media_links": [
+        {
+          "label": "中央社：監院指土地重劃圖籍錯誤引多年民怨 糾正新竹縣府（2026-06-24）",
+          "url": "https://www.cna.com.tw/news/aipl/202606240219.aspx",
+          "type": "news"
+        },
+        {
+          "label": "監察院新聞稿（本站抓取遭 403）",
+          "url": "https://www.cy.gov.tw/News_Content.aspx?n=792&s=37604",
           "type": "news"
         }
       ]
